@@ -51,13 +51,13 @@ areas:
   text: |-
     Humans are remarkably good at finding patterns, and sometimes we find them where none exist. *Face pareidolia*, the experience of seeing faces in everyday objects like wall outlets or clouds, offers a window into how we impose structure and meaning on what we perceive. Our work examines why some people experience pareidolia more than others (for example, its link to [absorption](https://doi.org/10.1007/s12144-023-04670-6)), develops a performance-based task that is sensitive to these individual differences, and explores how pareidolia relates to mood.
 
-- id: listening-effort
-  title: Degraded Speech Perception and Listening Effort
-  short_title: Listening effort
+- id: degraded-speech-perception
+  title: Degraded Speech Perception
+  short_title: Degraded Speech Perception
   summary: Understanding speech in difficult conditions.
   icon: research-speech.svg
   icon_alt: "Icon: a noisy speech waveform and a listener with an effort gauge"
   text: |-
     The recognition of speech is fundamental for so many day-to-day activities that we often take this skill for granted, particularly with respect to the diverse challenges that must be overcome for comprehension. Consider the simple example of watching a movie. In this scenario, we must selectively attend to the dialogue by filtering out "irrelevant" auditory information (e.g., underscoring music). Beyond this selective filtering, successful understanding is also influenced by factors such as the accent of the character and the current cognitive functioning of the listener.
 
-    This scenario illustrates that the listening effort required to understand speech depends on the interaction between perceptual, cognitive, and linguistic systems. When perceptual input does not align with a listener's expectations (e.g., because the speech is accented), greater demands are placed on cognitive resources to determine what was said. Individuals whose cognitive capabilities are consistently exceeded by the demands of the listening environment report mental fatigue when trying to understand speech, leading to increased anxiety and depression. These issues are often magnified in elderly listeners, who exhibit age-related declines in both sensory and cognitive abilities. This line of research thus aims to better characterize the construct of listening effort, as well as investigate methods for reducing listening effort in naturalistic speech comprehension.
+    This scenario illustrates that the effort required to understand speech depends on the interaction between perceptual, cognitive, and linguistic systems. When perceptual input does not align with a listener's expectations (e.g., because the speech is accented or heard in background noise), greater demands are placed on cognitive resources to determine what was said. This line of research aims to better characterize the perceptual and cognitive factors that contribute to understanding speech in these less-than-ideal conditions. Some of our recent work has highlighted the important role of [fluid intelligence](10.1016/j.cognition.2026.106692), above and beyond working memory, in understanding multiple forms of degraded speech.
