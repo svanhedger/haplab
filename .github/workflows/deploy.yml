@@ -56,7 +56,10 @@ jobs:
           target=$(tr -d '[:space:]' < deploy-target)
           echo "Deploy target: $target"
           if [ "$target" = "live" ]; then
-            aws s3 sync _site/ "s3://$BUCKET/" --exclude "_test/*" --only-show-errors
+            # --delete removes anything in the bucket that the built site no longer has
+            # (bucket versioning and the backup artifact above keep old copies).
+            aws s3 sync _site/ "s3://$BUCKET/" --delete --no-progress | tee sync.log
+            { echo "### Removed from bucket"; grep '^delete:' sync.log | sed 's|^delete: s3://[^/]*/|- |' || echo "- (nothing)"; } >> "$GITHUB_STEP_SUMMARY"
             paths="/*"
           else
             python3 make_preview.py

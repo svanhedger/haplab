@@ -27,7 +27,9 @@ Every push to `main` builds the site and deploys it with GitHub Actions
 (`.github/workflows/deploy.yml`), using the `haplab-deploy` AWS role (no stored keys).
 
 - `deploy-target` set to `test`: the site goes to https://haplab.ca/_test/index.html only.
-- `deploy-target` set to `live`: the site replaces https://haplab.ca/.
+- `deploy-target` set to `live`: the site replaces https://haplab.ca/, and any file in the
+  bucket that the built site doesn't contain (including `_test/`) is removed. The run's
+  summary lists what was removed.
 
 Each run first saves a copy of the bucket as a downloadable artifact (kept 90 days),
 and bucket versioning lets any file be restored.
