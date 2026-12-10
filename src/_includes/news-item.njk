@@ -1,0 +1,14 @@
+<li>
+ <time datetime="{{ n.date }}">{{ n.date | monthYear }}</time>
+ <h3>{{ n.title | mdi | safe }}</h3>
+ {{ n.text | md | safe }}
+ {%- if n.paper %}{% set p = publications | pubById(n.paper) %}{% if p %}
+ <p class="read"><a href="https://doi.org/{{ p.doi }}">Read the paper</a></p>{% endif %}{% endif %}
+ {%- if n.photos %}
+ <div class="photos">
+  {%- for ph in n.photos %}
+  <img src="/images/{{ ph.src }}" alt="{{ ph.alt }}" loading="lazy">
+  {%- endfor %}
+ </div>
+ {%- endif %}
+</li>

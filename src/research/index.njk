@@ -1,0 +1,21 @@
+---
+layout: base.njk
+title: Research
+kicker: Research
+heading: What we study
+---
+{% include "page-head.njk" %}
+<section class="block">
+ <div class="wrap narrow">
+  {{ research.intro | md | safe }}
+{%- for a in research.areas %}
+  <article class="area" id="{{ a.id }}">
+   <img src="/images/{{ a.icon }}" alt="{{ a.icon_alt }}" width="320" height="160">
+   <div>
+    <h2>{{ a.title }}</h2>
+    {{ a.text | md | safe }}
+   </div>
+  </article>
+{%- endfor %}
+ </div>
+</section>

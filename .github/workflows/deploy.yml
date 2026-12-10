@@ -1,0 +1,67 @@
+name: Deploy haplab.ca
+
+# Builds the site and copies it to the haplab.ca S3 bucket.
+# The file `deploy-target` decides where it goes:
+#   test -> https://haplab.ca/_test/   (the live site is not touched)
+#   live -> https://haplab.ca/
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write   # lets GitHub sign in to AWS through the haplab-deploy role
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+env:
+  BUCKET: haplab.ca
+  DISTRIBUTION: E2W2XAN9RS8ZMP
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Build
+        run: |
+          npm ci
+          npx @11ty/eleventy
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::555337169545:role/haplab-deploy
+          aws-region: us-east-2
+
+      - name: Back up the current bucket
+        run: aws s3 sync "s3://$BUCKET" backup/ --exclude "_test/*" --only-show-errors
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bucket-backup-${{ github.run_number }}
+          path: backup/
+          retention-days: 90
+
+      - name: Deploy
+        run: |
+          target=$(tr -d '[:space:]' < deploy-target)
+          echo "Deploy target: $target"
+          if [ "$target" = "live" ]; then
+            aws s3 sync _site/ "s3://$BUCKET/" --exclude "_test/*" --only-show-errors
+            paths="/*"
+          else
+            python3 make_preview.py
+            aws s3 sync preview/ "s3://$BUCKET/_test/" --delete --only-show-errors
+            paths="/_test/*"
+          fi
+          aws cloudfront create-invalidation --distribution-id "$DISTRIBUTION" --paths "$paths"
+          echo "### Deployed to ${target}: https://haplab.ca/$([ "$target" = live ] || echo _test/index.html)" >> "$GITHUB_STEP_SUMMARY"

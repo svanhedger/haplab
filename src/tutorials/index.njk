@@ -1,0 +1,37 @@
+---
+layout: base.njk
+title: Tutorials
+kicker: Tutorials
+heading: jsPsych tutorials
+lead: These video tutorials introduce some of the tools we use in the HAP Lab. If you are not affiliated with the lab, you are welcome too! They are a good start for anyone interested in programming online experiments in jsPsych.
+videos:
+  - title: Part 1 – Getting started
+    youtube: 7hg_NAwycoo
+    text: In this video, we will go through the process of downloading Visual Studio Code, take a quick tour of the jsPsych website, and open a template .html file that we will use in subsequent videos for developing a mock experiment.
+    files: [{text: Slides (PDF), url: resources/jspsych_01/01_HAP_jspsych.pdf}, {text: index.html, url: resources/jspsych_01/index.html}]
+  - title: Part 2 – Plug-ins and “Hello, World!”
+    youtube: wBuhvZILMcs
+    text: In this tutorial, we will go over the concepts of "plug-ins" and create a simple "experiment" in which we print "Hello, World!" to the screen and permit either a key press or a button press to end the experiment.
+    files: [{text: Slides (PDF), url: resources/jspsych_02/02_HAP_jspsych.pdf}, {text: index.html, url: resources/jspsych_02/index.html}]
+  - title: Part 3 – Timeline variables, creating an experiment
+    youtube: aNO01LBHoqg
+    text: In this video, we program a "Lexical Decision Task" experiment, and in doing so we introduce the important concept of timeline variables.
+    files: [{text: Slides (PDF), url: resources/jspsych_03/03_HAP_jspsych.pdf}, {text: index.html, url: resources/jspsych_03/index.html}]
+  - title: Part 4 – User experience considerations
+    youtube: 9vx1_mj8iB8
+    text: In this video, we will return to the Lexical Decision Task we completed in Part 3, with an eye on improving the user experience from the perspective of the participant (and also setting up the data in a manner that would facilitate subsequent processing).
+    files: [{text: Slides (PDF), url: resources/jspsych_04/04_HAP_jspsych.pdf}, {text: LDT.html, url: resources/jspsych_04/LDT.html}]
+---
+{% include "page-head.njk" %}
+<section class="block">
+ <div class="wrap narrow">
+{%- for v in videos %}
+  <article class="video">
+   <h2>{{ v.title }}</h2>
+   <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ v.youtube }}" title="{{ v.title }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+   <p>{{ v.text }}</p>
+   <p class="chips">{% for f in v.files %}<a href="/tutorials/{{ f.url }}" download>{{ f.text }}</a>{% endfor %}</p>
+  </article>
+{%- endfor %}
+ </div>
+</section>

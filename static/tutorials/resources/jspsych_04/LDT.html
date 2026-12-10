@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html>
+
+<meta charset="UTF-8">
+<title>Lexical Decision Task</title>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="https://unpkg.com/jspsych@7.3.0"></script>
+<script src="https://unpkg.com/@jspsych/plugin-html-button-response@1.1.1"></script>
+<script src="https://unpkg.com/@jspsych/plugin-html-keyboard-response@1.1.2"></script>
+<script src="https://unpkg.com/@jspsych/plugin-instructions@1.1.2"></script>
+
+
+<link href="https://unpkg.com/jspsych@7.3.0/css/jspsych.css" rel="stylesheet" type="text/css" />
+
+<body>
+
+<script>
+    
+
+/*
+///////////////////////////////////////
+// Lexical Decision Task Experiment //
+///////////////////////////////////////
+
+Participants are presented with text strings.
+Half are words, half are nonwords. Participants
+must respond as quickly and accurately as possible.
+
+
+*/
+
+
+/*
+Timeline and other Variables
+
+We first need to define jsPsych as a variable, which is critical for 
+using all of its associated functions and "plugins". In establishing
+jsPsych as a variable, this script also adds a function to save the 
+users' data locally at the end of the experiment. Although this is fine
+for testing scripts and for running experiments in the lab, we will 
+need to modify this before running an online experiment (this is covered
+in a later tutorial video).
+
+We then define a "timeline" variable. As you can see, at the 
+moment it is just an empty array. As you program your experiment, you will
+be adding trials (e.g., instruction trials) to this array using a handy
+built-in JavaScript function called "push". So, even though the timeline array
+is empty at the beginning, if we create an instructions screen, we can add it 
+to the timeline aray by simply writing:
+
+timeline.push(instuctions);
+
+Where "instructions" references the variable name of your instructions.
+
+*/
+//This initializes jsPsych and tells it to save your data (locally) at the end of the experiment!
+var jsPsych = initJsPsych({
+    on_finish: function(){
+        jsPsych.data.get().localSave('csv','ldt.csv');
+    }
+}); 
+var timeline = []; //no need to touch this line - jsPsych works by adding trials or blocks of trials to a "timeline" - as you can see, at the moment this is an empty array
+
+/*
+Main Code
+
+This is where you would put all of your custom code to run your experiment.
+Throughout the tutorial videos, we will design increasingly complex studies
+to give you a sense of the capabilities of jsPsych.
+*/
+
+//1. Instructions
+var ldt_instruct = {
+    type: jsPsychInstructions,
+    pages: [
+    '<p><b>Lexical Decision Task</b></p><p>Welcome to the experiment!</p><p>You will be making judgments about text that appears in the center of the screen.</p>',
+    '<p>Sometimes, the text will be a word (e.g., "bird"). Other times, the text will be a non-word (e.g., "birw").</p><p>If the text is a word, press the "z" key. If the text is a non-word, press the "m" key.</p>',
+    '<p>There will be 10 judgments in total.</p><p>Press the "Next" button below to begin!</p>'
+    ],
+    show_clickable_nav: true
+};
+
+timeline.push(ldt_instruct);
+
+//2. Main LDT Task
+//make a timeline variable
+var ldt_stimuli = [
+    {text: "apple", word: 1},
+    {text: "pear", word: 1},
+    {text: "cherry", word: 1},
+    {text: "orange", word: 1},
+    {text: "peach", word: 1},
+    {text: "appke", word: 0},
+    {text: "peaq", word: 0},
+    {text: "chepry", word: 0},
+    {text: "oramge", word: 0},
+    {text: "puach", word: 0}
+];
+
+var ldt_text = {
+    type: jsPsychHtmlKeyboardResponse,
+    stimulus: jsPsych.timelineVariable('text'),
+    choices: ['z', 'm'],
+    data: {word: jsPsych.timelineVariable('word')},
+    on_finish: function(data){
+        var gotitright; //we will update this depending on participant accuracy
+        if(data.response === "m" && data.word === 0){
+            gotitright = 1;
+        } else if(data.response === "z" && data.word === 1){
+            gotitright = 1;
+        } else {
+            gotitright = 0;
+        }
+        console.log(gotitright);
+        jsPsych.data.get().addToLast({correct: gotitright});
+    }
+};
+
+var fixation = {
+    type: jsPsychHtmlKeyboardResponse,
+    stimulus: '<p>+</p>',
+    trial_duration: 1500,
+    choices: "NO_KEYS"
+};
+
+var ldt_procedure = {
+    timeline: [ldt_text, fixation],
+    timeline_variables: ldt_stimuli,
+    randomize_order: true
+};
+
+timeline.push(ldt_procedure);
+
+//3. Wrap-Up Screen
+var goodbye = {
+    type: jsPsychHtmlKeyboardResponse,
+    stimulus: function(data){
+        var summarystats = jsPsych.data.get().select('correct').sum();
+        var mean_nonword = jsPsych.data.get().filter({word: 0}).select('rt').mean();
+        var mean_word = jsPsych.data.get().filter({word: 1}).select('rt').mean();
+        console.log(summarystats, mean_nonword, mean_word);
+        var html = "<p>Thank you for your responses!</p><p>This concludes the experiment.</p>You got "+summarystats+" out of 10 correct.</p><p>(press any key to save your data.)</p>";
+        return html;
+    }
+};
+
+timeline.push(goodbye);
+
+
+/*
+Wrapping up the Experiment
+
+You don't need to touch this part of the code either. Essentially, at the very end of the script, 
+you are telling jsPsych to run the timeline of different trials you have created. This is what 
+actually makes the webpage interactive!
+
+*/
+jsPsych.run(timeline);
+
+</script>

@@ -1,0 +1,132 @@
+# HAP Lab people. Moving someone to the alumni list = change status: current -> alum.
+#   status: pi | current | alum
+#   photo:  file in images/ (current members only)
+#   bio:    Markdown
+# Theses are listed under `theses`, grouped by academic year, newest first.
+
+people:
+
+- name: Stephen Van Hedger
+  status: pi
+  role: Principal Investigator
+  photo: steve.jpg
+  email: svanhedg@uwo.ca
+  bio: >-
+    Stephen is an Associate Professor in the Psychology Department at Huron. He received his Ph.D. from the
+    University of Chicago (Dept. of Psychology) in 2015, and also completed two postdoc positions. The first was at
+    the University of Chicago (Dept. of Psychology, Center for Practical Wisdom) working jointly with Dr. Howard
+    Nusbaum and Dr. Marc Berman. The second was at Western University (Dept. of Psychology, Brain and Mind
+    Institute) as a BrainsCAN Postdoctoral Fellow, working jointly with Dr. Ingrid Johnsrude and Dr. Laura
+    Batterink.
+  links:
+  - text: CV
+    url: https://svanhedger.github.io/cv/SVH_CV.pdf   # single copy of the CV lives on the personal site
+  - text: Google Scholar
+    url: https://scholar.google.com/citations?user=n2T5t1cAAAAJ&hl=en
+  - text: Email
+    url: mailto:svanhedg@uwo.ca
+
+- name: Georgia Bubel
+  status: current
+  role: Undergraduate Research Assistant (SSHRC IDG)
+  photo: georgia.jpeg
+  bio: >-
+    Georgia is a fourth-year student pursuing her Honours Specialization in Psychology at Huron with a Minor in
+    Studio Art at Western. In her spare time, she enjoys playing guitar, writing music, cooking, gardening and
+    painting.
+
+- name: Noor El Madani
+  status: current
+  role: Undergraduate Research Assistant (SSHRC IDG)
+  photo: noor.jpg
+  bio: >-
+    Noor is a fourth-year student pursuing her Honours Specialization in Psychology at Huron and Medical Sciences
+    at Western. She is currently a research assistant on a SSHRC Insight Development Grant examining how musical
+    features of speech influence attention and memory.
+
+- name: Claire Landry
+  status: current
+  role: Undergraduate Research Assistant (SSHRC IDG)
+  photo: claire.jpeg
+  bio: >-
+    Claire is a fourth-year student pursuing her Honours Specialization in Psychology at Huron. She loves learning about the brain, human behaviors, perception and thought. When Claire is not studying in the
+    library, she is always up for an adventure, or a game of catch with friends or family.
+
+- name: Petal Mund
+  status: current
+  role: Undergraduate Research Assistant (SSHRC IDG)
+  photo: petal.jpg
+  bio: >-
+    Petal is a third-year student pursuing her Honours Specialization in Psychology at Huron. She is currently a research assistant on a SSHRC Insight Development Grant examining how musical features of speech
+    influence attention and memory.
+
+- name: Emma Ruscitti
+  status: current
+  role: Undergraduate Research Assistant
+  photo: emma.jpg
+  bio: >-
+    Emma is a fourth-year student pursuing her Honours Specialization in Psychology at Huron. If she's not at school, you can usually
+    find her in a cozy space either reading, making music, or gaming. If you find cute Japanese blurbs or drawings of
+    cats in the HAP Lab, that's probably her!
+
+- name: Evan Smith
+  status: current
+  role: Project Manager (SSHRC IDG)
+  photo: evan.png
+  bio: >-
+    Evan graduated from Huron in 2023 and is currently working as a project manager for a SSHRC Insight Development
+    Grant examining how musical features of speech influence attention and memory. She is additionally pursuing an
+    M.Sc. at Western University (PI: Dr. Jessica Grahn).
+
+- {name: Ethan Axler, status: alum}
+- {name: Omolewa Babalola, status: alum}
+- {name: Noah Bongiovanni, status: alum}
+- {name: Alexa Bouchard, status: alum}
+- {name: Eden Brown, status: alum}
+- {name: Amish Gaur, status: alum}
+- {name: André Grenier, status: alum}
+- {name: Noah Hendricks-Polack, status: alum}
+- {name: Austyn (Sum Yee) Hoh, status: alum}
+- {name: Katherine Hull, status: alum}
+- {name: Katarina Jovanovic, status: alum}
+- {name: Huda Khudhair, status: alum}
+- {name: Irina Petrovic, status: alum}
+- {name: Hebe Wong, status: alum}
+
+theses:
+
+- year: 2025-2026
+  students:
+  - {name: Alexa Bouchard, title: Electrophysiological Markers of Illusory Face Perception, pdf: 2026_Bouchard.pdf}
+  - {name: Lucas Hardie, title: Acoustic Correlates of Child- and Adult-Directed Speech in a Large Corpus of Audiobook Recordings, pdf: 2026_Hardie.pdf}
+  - {name: Noah Hendricks-Polack, title: Individual Differences in Tone-Based Statistical Learning, pdf: 2026_HendricksPolack.pdf}
+  - {name: Katarina Jovanovic, title: "Memory for Degraded Speech: The Role of Noise Levels", pdf: 2026_Jovanovic.pdf}
+
+- year: 2024-2025
+  students:
+  - {name: Carson Kiriakopoulos, title: Musical Mode Perception, pdf: 2025_Kiriakopoulos.pdf}
+  - {name: Lauren Perry, title: Influence of Alcohol and Nonmedical Drug Use on Absolute Pitch Perception, pdf: 2025_Perry.pdf}
+  - {name: Yujia Zhao, title: Effects of Binaural Beats on Cognitive Functions, pdf: 2025_Zhao.pdf}
+
+- year: 2023-2024
+  students:
+  - {name: Ethan Axler, title: "An Investigation of the Effects of Suggestion in Auditory Memory: How Much Do Humans Really Like the Sound of Our Voice?", pdf: 2024_Axler.pdf}
+  - {name: Omolewa Babalola, title: "Understanding the Relationship between Misophonia and Musical Memory, Emotion, and Categorization", pdf: 2024_Babalola.pdf}
+  - {name: Morgan Clarke, title: "Environmental Narratives and Psychological Restoration: An Immersive Experience", pdf: 2024_Clarke.pdf}
+  - {name: Natalie Tong, title: The Role of Mindfulness in Experiencing Restoration from Spoken Narratives Describing Nature, pdf: 2024_Tong.pdf}
+
+- year: 2022-2023
+  students:
+  - {name: Mark Dunlop, title: "Effects of Age, Need for Cognition, and Cognitive Fatigue on Statistical Learning", pdf: 2023_Dunlop.pdf}
+  - {name: André Grenier, title: Assessing the Effectiveness of Different Training Paradigms in Pitch Categorisation, pdf: 2023_Grenier.pdf}
+  - {name: Evan Smith, title: Tonal Working Memory and Singing Ability Relate to Individual Differences in Long-Term Memory for Musical Pitch, pdf: 2023_Smith.pdf}
+  - {name: Jordan Thomson, title: "Effects of an Auditory-Based 15-Minute Daily Online Mindfulness Intervention on Cognitive Processing, Socio-Affective Functioning, and Dispositional Mindfulness", pdf: 2023_Thomson.pdf}
+
+- year: 2021-2022
+  students:
+  - {name: Huda Ahmed, title: The Influence of Environmental Sounds on Cognition and Mood, pdf: 2022_Ahmed.pdf}
+
+- year: 2020-2021
+  students:
+  - {name: Giuliana Brancato, title: The Effects of Virtual Walks on Health and Well-Being, url: "https://ir.lib.uwo.ca/cgi/viewcontent.cgi?article=1057&context=psych_uht"}
+  - {name: Hannah Cormier, title: The Role of Attention in Inducing Cross-Modal Aftereffects, url: "https://ir.lib.uwo.ca/cgi/viewcontent.cgi?article=1054&context=psych_uht"}

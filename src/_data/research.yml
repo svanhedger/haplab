@@ -1,0 +1,63 @@
+# HAP Lab research areas, in page order.
+#   icon:    file in images/ (SVG set generated to match)
+#   summary: one line for the home-page cards
+#   text:    Markdown; blank line = new paragraph
+
+intro: >-
+  Here, you can learn about some of the current research projects in the lab. If you are particularly interested
+  in any of these lines of work, feel free to contact us for more information. Some of these projects have
+  web-based components, so if you would like a first-hand feel for them, we encourage you to
+  [participate](/participate/).
+
+areas:
+
+- id: musical-speech
+  title: The Musicality of Speech (SSHRC Insight Development Grant)
+  short_title: The musicality of speech
+  summary: SSHRC-funded work and the HuMS Corpus.
+  icon: research-hums.svg
+  icon_alt: "Huron Musical Speech (HuMS) Corpus logo: a brain split between speech and music"
+  text: |-
+    Speech and song are rarely confused by listeners, yet both are dynamic signals that vary in pitch and timing. As a result, everyday speech can sometimes sound surprisingly *musical*, even when the speaker has no intention of singing. With support from a Social Sciences and Humanities Research Council (SSHRC) Insight Development Grant, we are examining how these musical features of speech influence attention and memory.
+
+    As part of this project, the lab developed the [Huron Musical Speech (HuMS) Corpus](https://hums-corpus.org), a freely available collection of more than 4,800 short excerpts from non-English audiobooks, spanning 14 talkers, 7 languages, and both child-directed and adult-directed books. Each excerpt is described by acoustic features (such as pitch and pitch stability), linguistic features (such as syllable count and speaking rate), and listener ratings of how melodic, rhythmic, and pleasant it sounds. We are using the corpus to ask how the musicality of speech differs across speakers and audiences, and whether more musical-sounding speech is attended to and remembered differently. We hope the corpus will also be useful to other researchers, for example for creating new "speech-to-song" stimuli. You can learn more, listen to examples, and download the corpus at [hums-corpus.org](https://hums-corpus.org).
+
+- id: absolute-pitch
+  title: Mechanisms of Absolute Pitch
+  short_title: Absolute pitch
+  summary: How pitch memory is distributed and learned.
+  icon: research-ap.svg
+  icon_alt: "Icon: a piano keyboard and a listener naming the note F sharp"
+  text: |-
+    If you ask a musician for an example of a musical talent or gift, one of the most common answers would be absolute pitch (also known as *perfect pitch*), and for good reason.
+
+    Typically defined as the ability to name or produce musical notes seemingly "out of thin air," absolute pitch is thought to be exceedingly rare. Absolute pitch has fascinated musicians, scholars, and the general population since it was first formally described, largely because of its conceptualization as a rare and enigmatic talent. Some of our current research examines fundamental aspects of absolute pitch, such as how it is distributed in the population. Are there really two, clearly distinct groups of listeners - those with and those without absolute pitch - or is absolute pitch ability more continuously distributed in the population? To help us answer this question, we encourage you to test your absolute pitch ability with our [online assessment](/participate/). Other relevant topics we are addressing in this research area include whether implicitly acquired pitch categories are related to the phenomenon of absolute pitch, whether specific environmental experiences can affect pitch perception for individuals with absolute pitch, the degree to which absolute pitch is trainable in adulthood, and the potential benefits of absolute pitch beyond music processing.
+
+- id: nature
+  title: The Restorativeness of Natural Environments
+  short_title: Restorative environments
+  summary: When and why nature sounds help.
+  icon: research-nature.svg
+  icon_alt: "Icon: a tree and sound waves reaching a listener"
+  text: |-
+    Many people seek out the sounds of nature, such as birdsong or a babbling brook, because they find them restorative. Compared with urban settings, natural environments have been linked to better mood, lower stress, and temporary improvements in attention. Our research asks *when* and *why* nature is restorative. Are nature sounds still beneficial when they are perceptually degraded? How much do restorative effects depend on how much a sound is liked? And can restoration be delivered through simulated nature walks or spoken stories about nature? Recent work from the lab on these questions has appeared in the [*Journal of Environmental Psychology*](https://doi.org/10.1016/j.jenvp.2025.102608).
+
+- id: pareidolia
+  title: Face Pareidolia
+  short_title: Face pareidolia
+  summary: Why some people see faces everywhere.
+  icon: research-pareidolia.svg
+  icon_alt: "Icon: a wall outlet that looks like a surprised face"
+  text: |-
+    Humans are remarkably good at finding patterns, and sometimes we find them where none exist. *Face pareidolia*, the experience of seeing faces in everyday objects like wall outlets or clouds, offers a window into how we impose structure and meaning on what we perceive. Our work examines why some people experience pareidolia more than others (for example, its link to [absorption](https://doi.org/10.1007/s12144-023-04670-6)), develops a performance-based task that is sensitive to these individual differences, and explores how pareidolia relates to mood.
+
+- id: listening-effort
+  title: Degraded Speech Perception and Listening Effort
+  short_title: Listening effort
+  summary: Understanding speech in difficult conditions.
+  icon: research-speech.svg
+  icon_alt: "Icon: a noisy speech waveform and a listener with an effort gauge"
+  text: |-
+    The recognition of speech is fundamental for so many day-to-day activities that we often take this skill for granted, particularly with respect to the diverse challenges that must be overcome for comprehension. Consider the simple example of watching a movie. In this scenario, we must selectively attend to the dialogue by filtering out "irrelevant" auditory information (e.g., underscoring music). Beyond this selective filtering, successful understanding is also influenced by factors such as the accent of the character and the current cognitive functioning of the listener.
+
+    This scenario illustrates that the listening effort required to understand speech depends on the interaction between perceptual, cognitive, and linguistic systems. When perceptual input does not align with a listener's expectations (e.g., because the speech is accented), greater demands are placed on cognitive resources to determine what was said. Individuals whose cognitive capabilities are consistently exceeded by the demands of the listening environment report mental fatigue when trying to understand speech, leading to increased anxiety and depression. These issues are often magnified in elderly listeners, who exhibit age-related declines in both sensory and cognitive abilities. This line of research thus aims to better characterize the construct of listening effort, as well as investigate methods for reducing listening effort in naturalistic speech comprehension.

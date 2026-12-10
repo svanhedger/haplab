@@ -1,0 +1,32 @@
+---
+layout: base.njk
+title: Publications
+kicker: Publications
+heading: Publications
+lead: "Work from the HAP Lab since 2020. An asterisk (*) marks a HAP Lab undergraduate student. For the full list, see [Dr. Van Hedger's publications](https://svanhedger.github.io/publications/)."
+---
+{% include "page-head.njk" %}
+{%- set lab = publications | labPubs %}
+{%- set sections = [
+  {heading: "Peer-reviewed articles", types: ["article"]},
+  {heading: "Book chapters and encyclopedia entries", types: ["chapter", "entry"]},
+  {heading: "Preprints", types: ["preprint"]}
+] %}
+<section class="block">
+ <div class="wrap">
+{%- for s in sections %}
+{%- set items = lab | whereIn("type", s.types) %}
+{%- if items.length %}
+  <h2 class="pub-section">{{ s.heading }}</h2>
+{%- for g in items | byYear %}
+  <h3 class="pub-year">{{ g.year }}</h3>
+  <ul class="pubs">
+{%- for p in g.items %}
+   <li>{{ p | ref(true) | safe }}</li>
+{%- endfor %}
+  </ul>
+{%- endfor %}
+{%- endif %}
+{%- endfor %}
+ </div>
+</section>

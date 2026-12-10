@@ -1,0 +1,50 @@
+---
+layout: base.njk
+---
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="kicker">Huron University · Psychology</span>
+   <h1>Huron Auditory Perception Lab</h1>
+   <p class="lead">We study how listeners recognize and understand patterns in sound, from speech to music, and how that ability can be improved across the lifespan.</p>
+   <a class="btn" href="/participate/">Participate in a study</a>
+   <a class="btn ghost" href="/research/">Explore our research</a>
+  </div>
+  <div class="hero-art"><img src="/images/hap-logo.png" alt="HAP Lab beaver logo" width="240" height="240"></div>
+ </div>
+</section>
+
+<section class="block">
+ <div class="wrap split">
+  <figure class="photo"><img src="/images/huron.jpg" alt="Stone archways at Huron University in autumn"></figure>
+  <div>
+   <h2>About us</h2>
+   <p>The HAP Lab is directed by <a href="/people/">Dr. Stephen Van Hedger</a> in the Department of Psychology at Huron University. As a small liberal arts institution, Huron gives undergraduate students the chance to take part in every stage of research, and most of our team are motivated, curious undergraduates.</p>
+  </div>
+ </div>
+</section>
+
+<section class="block tint">
+ <div class="wrap">
+  <span class="kicker">Research</span>
+  <h2>What we study</h2>
+  <div class="grid">
+{%- for a in research.areas %}
+   <a class="card" href="/research/#{{ a.id }}"><img src="/images/{{ a.icon }}" alt="" width="320" height="160"><h3>{{ a.short_title }}</h3><p>{{ a.summary }}</p></a>
+{%- endfor %}
+  </div>
+ </div>
+</section>
+
+<section class="block">
+ <div class="wrap">
+  <span class="kicker">Lab news</span>
+  <h2>Latest from the lab</h2>
+  <ul class="news">
+{%- for n in news | first(10) %}
+{% include "news-item.njk" %}
+{%- endfor %}
+  </ul>
+  <p class="more"><a href="/news/">All lab news →</a></p>
+ </div>
+</section>

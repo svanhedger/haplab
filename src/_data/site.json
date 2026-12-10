@@ -1,0 +1,15 @@
+{
+  "title": "HAP Lab",
+  "longTitle": "Huron Auditory Perception Lab",
+  "url": "https://haplab.ca",
+  "description": "The Huron Auditory Perception (HAP) Lab at Huron University studies how listeners learn and understand patterns in speech and music.",
+  "email": "svanhedg@uwo.ca",
+  "nav": [
+    {"text": "Home", "url": "/"},
+    {"text": "People", "url": "/people/"},
+    {"text": "Research", "url": "/research/"},
+    {"text": "Publications", "url": "/publications/"},
+    {"text": "News", "url": "/news/"},
+    {"text": "Participate", "url": "/participate/"}
+  ]
+}

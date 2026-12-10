@@ -1,0 +1,62 @@
+---
+layout: base.njk
+title: People
+kicker: People
+heading: Our team
+lead: If you are a motivated undergraduate student interested in cognition and perception, we encourage you to [get in touch](mailto:svanhedg@uwo.ca) about research volunteer opportunities.
+---
+{% include "page-head.njk" %}
+{%- set pi = (people.people | where("status", "pi"))[0] %}
+<section class="block">
+ <div class="wrap">
+  <article class="person pi">
+   <img src="/images/{{ pi.photo }}" alt="Portrait of {{ pi.name }}" loading="lazy">
+   <div>
+    <h2>{{ pi.name }}</h2>
+    <p class="role">{{ pi.role }}</p>
+    {{ pi.bio | md | safe }}
+    <p class="chips">{% for l in pi.links %}<a href="{{ l.url }}">{{ l.text }}</a>{% endfor %}</p>
+   </div>
+  </article>
+ </div>
+</section>
+
+<section class="block tint">
+ <div class="wrap">
+  <h2>Current members</h2>
+  <div class="people-grid">
+{%- for m in people.people | where("status", "current") %}
+   <article class="person">
+    <img src="/images/{{ m.photo }}" alt="Portrait of {{ m.name }}" loading="lazy">
+    <h3>{{ m.name }}</h3>
+    <p class="role">{{ m.role }}</p>
+    {{ m.bio | md | safe }}
+   </article>
+{%- endfor %}
+  </div>
+ </div>
+</section>
+
+<section class="block">
+ <div class="wrap split-top">
+  <div>
+   <h2>Honours theses</h2>
+{%- for t in people.theses %}
+   <h3 class="pub-year">{{ t.year | replace("-", "–") }}</h3>
+   <ul class="theses">
+{%- for s in t.students %}
+    <li><strong>{{ s.name }}</strong>, “{{ s.title }}” {% if s.pdf %}<a class="pdf" href="/pubs/{{ s.pdf }}" aria-label="PDF of {{ s.name }}'s thesis">PDF</a>{% elif s.url %}<a class="pdf" href="{{ s.url }}" aria-label="{{ s.name }}'s thesis at Western Libraries">PDF</a>{% endif %}</li>
+{%- endfor %}
+   </ul>
+{%- endfor %}
+  </div>
+  <div>
+   <h2>Lab alumni</h2>
+   <ul class="alumni">
+{%- for a in people.people | where("status", "alum") | bySurname %}
+    <li>{{ a.name }}</li>
+{%- endfor %}
+   </ul>
+  </div>
+ </div>
+</section>

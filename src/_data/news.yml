@@ -1,0 +1,186 @@
+# HAP Lab news, newest first. The home page shows the newest 10; all items appear on /news/.
+#   date:   YYYY-MM
+#   paper:  id from publications.yml; adds a "Read the paper" link
+#   text:   Markdown (*italics*, **bold**, [link text](url))
+#   photos: files in images/, each with alt text
+
+- date: 2026-08
+  title: New publication in *Cognition*
+  paper: 2026-cog
+  text: Congratulations to Joseph Rovetti, a Ph.D. student co-supervised by Dr. Van Hedger, whose work with Dr.
+    Ingrid Johnsrude on the cognitive architecture of degraded speech intelligibility has been published in *Cognition*!
+
+- date: 2026-07
+  title: HAP Lab presents at SMPC 2026
+  text: A **huge** congratulations to everyone who presented at the biennial conference for the Society for Music
+    Perception and Cognition at Northwestern University (Evanston, IL)! In total, the HAP Lab was a part of *five*
+    posters and *two* talks. Noah Hendricks-Polack, Erin Carroll, Petal Mund, Eden Brown, Lauren Perry, Evan Smith,
+    and Claire Landry all attended the conference, presenting work on topics including the musicality of speech
+    (introducing the new Huron Musical Speech corpus), individual differences in the statistical learning of tonal
+    sequences, and environmental factors that shift absolute pitch. Dr. Van Hedger also gave a talk on the vocal
+    advantage in absolute pitch memory.
+  photos:
+  - src: smpc26-01.jpg
+    alt: HAP Lab members with their poster at SMPC 2026
+  - src: smpc26-02.jpg
+    alt: HAP Lab members and colleagues at SMPC 2026, Northwestern University
+  - src: smpc26-03.jpg
+    alt: HAP Lab members on a Chicago river boat tour during SMPC 2026
+
+- date: 2026-07
+  title: New publication in *Memory & Cognition*
+  paper: 2026-mc
+  text: Dr. Van Hedger collaborated with Stacey Reyes, Dr. Priya Kalra, and Dr. Laura Batterink on a project showing
+    that divided attention disrupts explicit, but not implicit, memory in statistical learning, and that this disruption
+    depends on the domain of the competing task. The work is published in *Memory & Cognition*.
+
+- date: 2026-03
+  title: New publication in *Current Psychology*
+  paper: 2026-zhao
+  text: Congratulations to Yujia Zhao, whose honours thesis work served as the foundation for a publication in *Current
+    Psychology*! Katarina Jovanovic was also a co-author on the project. The work examines the effects of binaural
+    beats on attention, reading comprehension, and mood.
+
+- date: 2026-02
+  title: New publication in *Journal of Environmental Psychology*
+  paper: 2026-jevp
+  text: Congratulations to Adam Cotton, whose M.Sc. work at Western University (on which Dr. Van Hedger served as
+    an advisory committee member) has been published in the *Journal of Environmental Psychology*! The project,
+    conducted with Dr. Ewan Macpherson and Dr. Jessica Grahn, examined how people evaluate natural soundscapes,
+    and found that aesthetic preference shapes soundscape evaluations, with limited effects of exposure to ultrasound.
+
+- date: 2026-02
+  title: New publication in *Journal of Speech, Language, and Hearing Research*
+  paper: 2026-jslhr
+  text: Dr. Van Hedger collaborated with Sophia Robinson, Rafaela Platkin, Sarah Bobbitt, and Dr. Blake Butler on
+    a project comparing objective and subjective measures of children's engagement with auditory narratives. The
+    work is published in the *Journal of Speech, Language, and Hearing Research*.
+
+- date: 2025-08
+  title: Musicians show no edge in early brain sound processing
+  paper: 2025-nc
+  text: This large, multi-institution project (on which Dr. Van Hedger was a co-author) found no musician-related
+    advantages for early neural markers of sound encoding. The work was published in *Nature Communications*. *Neuroscience
+    News* has an [accessible write-up of the work](https://neurosciencenews.com/musician-auditory-processing-29567/).
+
+- date: 2025-07
+  title: New publication in *Psychology International*
+  paper: 2025-pi
+  text: Congratulations to Jordan Thomson, whose thesis work served as the foundation for a publication in *Psychology
+    International*! The work used a randomized control trial design to assess the effects of mindfulness meditation,
+    compared to listening to a podcast, on a host of cognitive and affective outcomes.
+
+- date: 2025-04
+  title: New publication in *Journal of Environmental Psychology*
+  paper: 2025-jevp
+  text: Congratulations to Huda Ahmed, whose thesis work served as the foundation for a publication in the *Journal
+    of Environmental Psychology*! The work examines how perceptually degrading nature sounds influences their restorative
+    potential.
+
+- date: 2025-01
+  title: New publication in *Memory & Cognition*
+  paper: 2025-mc
+  text: Congratulations to Katarina Jovanovic, André Grenier, and Austyn (Sum Yee) Hoh, who are all co-authors on
+    a lab project examining the influence of tonal short-term memory in both incidentally and intentionally acquired
+    absolute pitch categories! The paper is published in *Memory & Cognition*.
+
+- date: 2024-12
+  title: New publication in *Current Psychology*
+  paper: 2024-cups-babalola
+  text: Congratulations to Omolewa (Lewa) Babalola, whose Centre for Undergraduate Research Learning (CURL) Fellowship
+    work in the HAP Lab has been accepted in *Current Psychology*!
+
+- date: 2024-10
+  title: New publication in *Attention, Perception, & Psychophysics*
+  paper: 2025-app
+  text: Congratulations to Hannah Cormier, whose thesis work served as the foundation for a publication in *Attention,
+    Perception, & Psychophysics*! The work examines the role of attention in a musically induced visual motion aftereffect.
+
+- date: 2024-07
+  title: HAP Lab presents at SMPC 2024
+  text: A **huge** congratulations to *four* current and former Huron undergraduates presenting their work at the
+    biennial conference for the Society for Music Perception and Cognition (Banff, AB). Ana Miranda Guimaraes and
+    Omolewa Babalola presented their work in person at the conference. Katarina Jovanovic and Sum Yee Hoh could
+    not attend in person, but were co-authors on a poster given by Dr. Van Hedger.
+  photos:
+  - src: smpc-01.jpg
+    alt: HAP Lab students at SMPC 2024 in Banff (1 of 3)
+  - src: smpc-02.jpg
+    alt: HAP Lab students at SMPC 2024 in Banff (2 of 3)
+  - src: smpc-03.jpg
+    alt: HAP Lab students at SMPC 2024 in Banff (3 of 3)
+
+- date: 2024-03
+  title: Dr. Van Hedger discusses absolute pitch in German media
+  text: Dr. Van Hedger discusses absolute pitch on a [radio segment on Südwestrundfunk](https://www.swr.de/swrkultur/wissen/neue-studien-zum-absoluten-gehoer-jeder-hat-es-ein-bisschen-100.html)
+    and an [article in *Die Zeit*](https://www.zeit.de/2024/14/absolutes-gehoer-musikwissenschaft-toene).
+
+- date: 2024-02
+  title: New publication in *Memory & Cognition*
+  paper: 2024-mc
+  text: Congratulations to Evan Smith, whose thesis work in the HAP Lab has been accepted in *Memory & Cognition*!
+
+- date: 2023-12
+  title: New publication in *Psychology of Aesthetics, Creativity, and the Arts*
+  paper: 2023-paca
+  text: Congratulations to Huda Khudhair and Noah Bongiovanni, whose volunteer work in the HAP Lab has been accepted
+    in *Psychology of Aesthetics, Creativity, and the Arts*!
+
+- date: 2023-10
+  title: New publication in *Music & Science*
+  paper: 2023-ms
+  text: Congratulations to Noah Bongiovanni, whose volunteer work in the HAP Lab has been accepted in *Music & Science*!
+
+- date: 2023-05
+  title: HAP Lab presents at the Midwest Cognitive Science Conference
+  text: Noah Bongiovanni and Dr. Stephen Van Hedger both presented work at the Midwest Cognitive Science Conference
+    (Grand Rapids, MI).
+  photos:
+  - src: noah-mcsm.jpg
+    alt: Noah Bongiovanni at the Midwest Cognitive Science Conference
+  - src: steve-mcsm.jpg
+    alt: Dr. Van Hedger at the Midwest Cognitive Science Conference
+  - src: stevenoah-mcsm.jpg
+    alt: Noah Bongiovanni and Dr. Van Hedger at the Midwest Cognitive Science Conference
+
+- date: 2023-05
+  title: New publication in *Memory & Cognition*
+  paper: 2023-mc
+  text: Congratulations to Noah Bongiovanni, whose volunteer work in the HAP Lab has been accepted in *Memory &
+    Cognition*!
+
+- date: 2023-04
+  title: New publication in *Current Psychology*
+  paper: 2024-cups-hull
+  text: Congratulations to Kate Hull, whose volunteer work in the HAP Lab has been accepted in *Current Psychology*!
+
+- date: 2023-01
+  title: New publication in *Attention, Perception, & Psychophysics*
+  paper: 2023-app
+  text: Congratulations to Noah Bongiovanni, whose thesis work (University of Notre Dame) has been accepted in *Attention,
+    Perception, & Psychophysics*!
+
+- date: 2022-02
+  title: New publication in the *Journal of Environmental Psychology*
+  paper: 2022-jevp-brancato
+  text: Congratulations to Giuliana Brancato, whose honours thesis work has been accepted in the *Journal of Environmental
+    Psychology*!
+
+- date: 2022-02
+  title: CIHR Project Grant awarded
+  text: The HAP Lab will be collaborating with researchers from Western University (Dr. Ingrid Johnsrude and Dr.
+    Susan Scollie) and from the Rotman Research Institute (Dr. Björn Herrmann) to investigate the [cognitive neuroscience
+    of listening effort](https://webapps.cihr-irsc.gc.ca/decisions/p/project_details.html?applId=452313&lang=en)
+    (5 years; $742,050).
+
+- date: 2021-09
+  title: Why can't we identify music notes as well as colors?
+  text: This [press release](https://news.uchicago.edu/story/why-cant-we-identify-music-notes-well-colors-perfect-pitch-study-offers-clues)
+    by the University of Chicago details a new study - using electrophysiology to characterize absolute pitch ability
+    - that was co-authored by Dr. Van Hedger.
+
+- date: 2020-11
+  title: How to optimize your ability to focus with sound and music
+  text: In this [piece](https://debugger.medium.com/how-to-optimize-your-ability-to-focus-with-sound-and-music-b59731128be8)
+    by Angela Lashbrook written for the Medium Blog "Debugger", Dr. Van Hedger is interviewed about how specific
+    kinds of music, nature sounds, and "8D" audio might relate to work productivity.

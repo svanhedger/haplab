@@ -1,0 +1,39 @@
+---
+layout: base.njk
+title: Participate
+kicker: Participate
+heading: Take part in our research
+lead: Try one of the lab's current online studies. We recommend headphones, but you can also take part using speakers.
+studies:
+  - title: Perfect Pitch Game
+    minutes: 10
+    text: Try to identify single pitches based on their note names. Short questionnaire to follow. Feedback provided at the end.
+    url: https://perfect-pitch-test.com
+  - title: Do You See the Face?
+    minutes: 10
+    text: Make judgments about images that appear on the screen. Short questionnaire to follow.
+    url: https://haplab.online/vispar/norm
+  - title: What Do You Like?
+    minutes: 15
+    text: Listen to sounds and rate how pleasing they are to you. Short questionnaire to follow. Description provided at the end.
+    url: https://www.haplab.online/nataes/website/
+  - title: Pop Song Game
+    minutes: 10
+    text: Try to remember details about how popular recordings sound. Short questionnaire to follow. Feedback provided at the end.
+    url: https://haplab.online/ap/apm-website
+---
+{% include "page-head.njk" %}
+<section class="block">
+ <div class="wrap">
+  <div class="grid studies">
+{%- for s in studies %}
+   <article class="card study">
+    <h2>{{ s.title }}</h2>
+    <p class="duration">About {{ s.minutes }} minutes</p>
+    <p>{{ s.text }}</p>
+    <a class="btn" href="{{ s.url }}">Begin<span class="sr-only"> {{ s.title }}</span></a>
+   </article>
+{%- endfor %}
+  </div>
+ </div>
+</section>

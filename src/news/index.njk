@@ -1,0 +1,17 @@
+---
+layout: base.njk
+title: News
+kicker: Lab news
+heading: News
+lead: Publications, conference trips, grants, and media coverage from the HAP Lab.
+---
+{% include "page-head.njk" %}
+<section class="block">
+ <div class="wrap">
+  <ul class="news">
+{%- for n in news %}
+{% include "news-item.njk" %}
+{%- endfor %}
+  </ul>
+ </div>
+</section>
